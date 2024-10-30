@@ -1,4 +1,7 @@
 ## 브랜치 전략
+* main - dev - feature 로 구분, feature의 개발이 완료될때마다 dev에 merge
+* 요구사항 중 일정 단계가 구현 및 테스트 완료 될때마다 dev → main으로 통합
+* feature/#이슈번호-기능명
 
 ## 커밋 컨벤션
 - `[태그] 제목`의 형식
