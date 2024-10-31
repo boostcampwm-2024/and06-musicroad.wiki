@@ -13,6 +13,6 @@
 <h2>💼 발표 자료</h2>
 <ul>
   <li>
-    <a href="https://www.notion.so/1-130ea5e5fc1780eab2f2e1441312430b">1주차 발표 자료</a>
+    <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.g30369f46ccd_5_53">1주차 발표 자료</a>
   </li>
 </ul>
