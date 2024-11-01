@@ -12,9 +12,9 @@
 </ul>
 <h2>💬 1주차 </h2>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/%08Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/10%EC%9B%94-29%EC%9D%BC">24-10-29</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/10%EC%9B%94-30%EC%9D%BC">24-10-30</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/10%EC%9B%94-31%EC%9D%BC">24-10-31</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/11%EC%9B%94-1%EC%9D%BC">24-11-01</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-29%EC%9D%BC">24-10-29</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-30%EC%9D%BC">24-10-30</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-31%EC%9D%BC">24-10-31</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-11%EC%9B%94-1%EC%9D%BC">24-11-01</a></li>
   </ul>
