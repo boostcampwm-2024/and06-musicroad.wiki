@@ -3,12 +3,15 @@
 * 요구사항 중 일정 단계가 구현 및 테스트 완료 될때마다 dev → main으로 통합
 * feature/#이슈번호-기능명
 
+## PR 제목
+`[브랜치 태그] 주요 작업 내용`
+
 ## 커밋 컨벤션
 - `[태그] 제목`의 형식
 
   |태그|의미|
   |:---:|:---|
-  |feat|새로운 기능 추가|
+  |feature|새로운 기능 추가|
   |fix|버그 해결|
   |doc|README, ignore 등 문서화 관련 작업|
   |build|빌드 파일 수정 <br> gradle, libs.versions.toml, AndroidManifest.xml 등|
