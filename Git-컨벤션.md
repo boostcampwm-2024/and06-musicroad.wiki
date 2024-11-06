@@ -1,6 +1,7 @@
 ## 브랜치 전략
 * main - dev - feature 로 구분, feature의 개발이 완료될때마다 dev에 merge
 * 요구사항 중 일정 단계가 구현 및 테스트 완료 될때마다 dev → main으로 통합
+* 브랜치 종류 : develop, main, feature, fix
 * feature/#이슈번호-기능명
 
 ## PR 제목
