@@ -21,7 +21,7 @@
   |refactor|리팩토링 <br> 함수 분리, 코드 구조 변경(단일 파일)|
   |chore|파일 위치 변경, 프로젝트 구조 수정|
   |style|코드 포맷 수정(띄어쓰기, 들여쓰기 등)|
-  |test||
+  |test|테스트 코드|
 
 ## Xml Convention
 
