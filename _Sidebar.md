@@ -24,4 +24,5 @@
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week2-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week2-%E2%80%90-11%EC%9B%94-04%EC%9D%BC">24-11-04</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week2-%E2%80%90-11%EC%9B%94-05%EC%9D%BC">24-11-05</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-6-136ea5e5fc17802eb45acf238c8f1335?pvs=4">24-11-06</a></li>
   </ul>
