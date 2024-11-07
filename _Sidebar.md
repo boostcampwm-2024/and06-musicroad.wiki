@@ -1,4 +1,8 @@
 <h1>🎧 Music Road</h1>
+<h2> 프로젝트 소개 </h2>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/MusicRoad-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
+  </ul>
 <h2>✏️ 프로젝트 규칙</h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
