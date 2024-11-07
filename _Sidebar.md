@@ -10,10 +10,13 @@
     <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.p">1주차 발표 자료</a>
   </li>
 </ul>
-<h2> 🛠 기술 공유</h2>
+<h2> 🛠 기술 및 학습</h2>
 <ul>
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Firebase-Firestore-vs-RealtimeDB-134ea5e5fc1780cb858dd2def297f16f?pvs=4">Firestore, RealtimeDB 비교</a>
+  </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/135ea5e5fc17800da096c51e15b8b752?pvs=4">지도에 내 위치와 반경 표시하기</a>
   </li>
 </ul>
 <h2>💬 1주차 </h2>
