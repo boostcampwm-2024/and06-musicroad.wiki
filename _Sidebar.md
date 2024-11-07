@@ -12,6 +12,9 @@
 </ul>
 <h2> 🛠 기술 공유</h2>
 <ul>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/Firebase-Firestore-vs-RealtimeDB-134ea5e5fc1780cb858dd2def297f16f?pvs=4">Firestore, RealtimeDB 비교</a>
+  </li>
 </ul>
 <h2>💬 1주차 </h2>
   <ul>
