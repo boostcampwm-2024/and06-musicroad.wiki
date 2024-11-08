@@ -38,7 +38,6 @@
   <li>
     영상 처리
     <ul>
-      <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">기술 검토 및 기획</a></li>
     </ul>
   </li>
 </ul>
