@@ -25,7 +25,22 @@
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Coil-vs-Glide-136ea5e5fc1780b8a2efec5d56448f30?pvs=4">Coil vs Glide 비교</a>
   </li>
-
+  <li>
+    마커 클러스터링
+    <ul>
+    </ul>
+  </li>
+  <li>
+    오디오 재생
+    <ul>
+    </ul>
+  </li>
+  <li>
+    영상 처리
+    <ul>
+      <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">기술 검토 및 기획</a></li>
+    </ul>
+  </li>
 </ul>
 <h2>💬 1주차 </h2>
   <ul>
