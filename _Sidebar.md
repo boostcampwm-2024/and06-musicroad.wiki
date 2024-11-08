@@ -44,3 +44,12 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-6-136ea5e5fc17802eb45acf238c8f1335?pvs=4">24-11-06</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-7-137ea5e5fc178095a723d94f955aab4d?pvs=4">24-11-07</a></li>
   </ul>
+
+<details>
+<summary><h2>👀 팀 회고</h2></summary>
+
+<ul>
+  <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차</a></li>
+</ul>
+
+</details>
