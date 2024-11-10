@@ -13,6 +13,9 @@
   <li>
     <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.p">1주차 발표 자료</a>
   </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/2-137ea5e5fc1780ecab60f8b4c64f4aae?pvs=4">2주차 발표 자료</a>
+  </li>
 </ul>
 <h2> 🛠 기술 및 학습</h2>
 <ul>
