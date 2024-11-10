@@ -29,7 +29,7 @@
     <a href="https://cultured-lan-6c6.notion.site/Coil-vs-Glide-136ea5e5fc1780b8a2efec5d56448f30?pvs=4">Coil vs Glide 비교</a>
   </li>
   <li>
-    <a href="https://cultured-lan-6c6.notion.site/Geo-Hash-Geo-Fire-137ea5e5fc17802fbe50def3722f19de?pvs=4">Coil vs Glide 비교</a>
+    <a href="https://cultured-lan-6c6.notion.site/Geo-Hash-Geo-Fire-137ea5e5fc17802fbe50def3722f19de?pvs=4">GeoFire와 GeoHash</a>
   </li>
   <li>
     <a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a>
