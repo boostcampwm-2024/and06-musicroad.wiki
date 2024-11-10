@@ -29,7 +29,7 @@
     <a href="https://cultured-lan-6c6.notion.site/Coil-vs-Glide-136ea5e5fc1780b8a2efec5d56448f30?pvs=4">Coil vs Glide 비교</a>
   </li>
   <li>
-    <a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형 UI으로 만드는 InfoWindow</a>
+    <a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a>
   </li>
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Splash-13aea5e5fc178090893fccc4d88a5e64">모든 버전에 대응하는 Splash 화면</a>
