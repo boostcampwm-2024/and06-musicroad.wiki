@@ -23,7 +23,7 @@
     <a href="https://cultured-lan-6c6.notion.site/Firebase-Firestore-vs-RealtimeDB-134ea5e5fc1780cb858dd2def297f16f?pvs=4">Firestore, RealtimeDB 비교</a>
   </li>
   <li>
-    <a href="https://cultured-lan-6c6.notion.site/135ea5e5fc17800da096c51e15b8b752?pvs=4">지도에 내 위치와 반경 표시하기</a>
+    <a href="https://cultured-lan-6c6.notion.site/135ea5e5fc17800da096c51e15b8b752?pvs=4">지도에 내 위치 표시 및 초기 로딩 속도 개선</a>
   </li>
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Coil-vs-Glide-136ea5e5fc1780b8a2efec5d56448f30?pvs=4">Coil vs Glide 비교</a>
