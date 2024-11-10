@@ -32,6 +32,9 @@
     <a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">InfoWindow UI 크기 대응</a>
   </li>
   <li>
+    <a href="https://cultured-lan-6c6.notion.site/Splash-13aea5e5fc178090893fccc4d88a5e64">모든 버전에 대응하는 Splash 화면</a>
+  </li>
+  <li>
     마커 클러스터링
     <ul>
     </ul>
