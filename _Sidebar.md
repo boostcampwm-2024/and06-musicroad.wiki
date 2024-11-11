@@ -72,6 +72,12 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-7-137ea5e5fc178095a723d94f955aab4d?pvs=4">24-11-07</a></li>
   </ul>
 
+<h2>💬 3주차 </h2>
+  <ul>
+    <li><a href="https://cultured-lan-6c6.notion.site/Week3-130ea5e5fc17802f8dccc7a4ff7baa99?pvs=4">데일리 스크럼</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-11-13bea5e5fc1780b3b009dc3241b3c2f2?pvs=4">24-11-11</a></li>
+  </ul>
+
 <details>
 <summary><h2>👀 팀 회고</h2></summary>
 
