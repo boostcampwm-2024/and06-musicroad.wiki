@@ -37,6 +37,7 @@
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Splash-13aea5e5fc178090893fccc4d88a5e64">모든 버전에 대응하는 Splash 화면</a>
   </li>
+  <li><a href="https://www.notion.so/API-13aea5e5fc1780e3a497fb5cdc4e2e9c">마커 아이콘 커스텀 뷰 만들기</a></li>
   <li>
     마커 클러스터링
     <ul>
