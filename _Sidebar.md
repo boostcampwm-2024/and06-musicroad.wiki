@@ -76,6 +76,7 @@
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week3-130ea5e5fc17802f8dccc7a4ff7baa99?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-11-13bea5e5fc1780b3b009dc3241b3c2f2?pvs=4">24-11-11</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-12-13cea5e5fc17803383dec7d1cd5ff81d?pvs=4">24-11-12</a></li>
   </ul>
 
 <details>
