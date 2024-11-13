@@ -39,6 +39,8 @@
   </li>
   <li><a href="https://cultured-lan-6c6.notion.site/API-13aea5e5fc1780e3a497fb5cdc4e2e9c?pvs=4">마커 아이콘 커스텀 뷰 만들기</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
+  <li><a href="https://cultured-lan-6c6.notion.site/ViewModel-NavBackStackEntry-136ea5e5fc1780ea94b7f254b370a11a?pvs=4">NavBackStackEntry와 컴포즈에서의 ViewModel 공유</a>
+  </li>
   <li>
     마커 클러스터링
     <ul>
