@@ -41,6 +41,8 @@
   <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/ViewModel-NavBackStackEntry-136ea5e5fc1780ea94b7f254b370a11a?pvs=4">NavBackStackEntry와 컴포즈에서의 ViewModel 공유</a>
   </li>
+  <li><a href="https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4">음원 재생 - 기술 검토 및 기획 </a>
+  </li>
   <li>
     마커 클러스터링
     <ul>
