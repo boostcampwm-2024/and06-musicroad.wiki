@@ -16,6 +16,9 @@
   <li>
     <a href="https://cultured-lan-6c6.notion.site/2-137ea5e5fc1780ecab60f8b4c64f4aae?pvs=4">2주차 발표 자료</a>
   </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/3-13eea5e5fc17808e92b8fb1cc2566332?pvs=4">3주차 발표 자료</a>
+  </li>
 </ul>
 <h2> 🛠 기술 및 학습</h2>
 <ul>
