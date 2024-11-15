@@ -57,8 +57,7 @@
    </li>
   <li>
     영상 처리
-    <ul>
-    </ul>
+    <ul><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획 </a></ul>
   </li>
 </ul>
 <h2>💬 1주차 </h2>
