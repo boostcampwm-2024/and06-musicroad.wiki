@@ -93,5 +93,9 @@
 <ul>
   <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
 </ul>
+<ul>
+  <li><a href="https://cultured-lan-6c6.notion.site/3-138ea5e5fc1780c883ddeafa599152bc?pvs=4">3주차 팀 회고</a></li>
+</ul>
+
 
 </details>
