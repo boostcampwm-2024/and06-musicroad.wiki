@@ -59,7 +59,6 @@
     <ul><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획 </a></ul>
   </li>
 </ul>
-
 <details>
 <summary><h2>💬 1주차 </h2></summary>
   <ul>
@@ -70,7 +69,6 @@
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-11%EC%9B%94-01%EC%9D%BC">24-11-01</a></li>
   </ul>
 </details>
-
 <details>
 <summary><h2>💬 2주차 </h2></summary>
   <ul>
@@ -81,7 +79,6 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-7-137ea5e5fc178095a723d94f955aab4d?pvs=4">24-11-07</a></li>
   </ul>
 </details>
-
 <details>
 <summary><h2>💬 3주차 </h2></summary>
   <ul>
@@ -91,13 +88,10 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-13-13dea5e5fc17800cb7bde3ca9be5c77c?pvs=4">24-11-13</a></li>
   </ul>
 </details>
-
 <details>
 <summary><h2>👀 팀 회고</h2></summary>
-
 <ul>
   <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/3-138ea5e5fc1780c883ddeafa599152bc?pvs=4">3주차 팀 회고</a></li>
 </ul>
-
 </details>
