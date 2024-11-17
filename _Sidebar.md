@@ -59,7 +59,9 @@
     <ul><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획 </a></ul>
   </li>
 </ul>
-<h2>💬 1주차 </h2>
+
+<details>
+<summary><h2>💬 1주차 </h2></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-29%EC%9D%BC">24-10-29</a></li>
@@ -67,8 +69,10 @@
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-31%EC%9D%BC">24-10-31</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-11%EC%9B%94-01%EC%9D%BC">24-11-01</a></li>
   </ul>
+</details>
 
-<h2>💬 2주차 </h2>
+<details>
+<summary><h2>💬 2주차 </h2></summary>
   <ul>
     <li><a href="http://cultured-lan-6c6.notion.site">데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week2-%E2%80%90-11%EC%9B%94-04%EC%9D%BC">24-11-04</a></li>
@@ -76,14 +80,17 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-6-136ea5e5fc17802eb45acf238c8f1335?pvs=4">24-11-06</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-7-137ea5e5fc178095a723d94f955aab4d?pvs=4">24-11-07</a></li>
   </ul>
+</details>
 
-<h2>💬 3주차 </h2>
+<details>
+<summary><h2>💬 3주차 </h2></summary>
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week3-130ea5e5fc17802f8dccc7a4ff7baa99?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-11-13bea5e5fc1780b3b009dc3241b3c2f2?pvs=4">24-11-11</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-12-13cea5e5fc17803383dec7d1cd5ff81d?pvs=4">24-11-12</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-13-13dea5e5fc17800cb7bde3ca9be5c77c?pvs=4">24-11-13</a></li>
   </ul>
+</details>
 
 <details>
 <summary><h2>👀 팀 회고</h2></summary>
