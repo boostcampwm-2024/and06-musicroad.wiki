@@ -44,7 +44,7 @@
   <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/ViewModel-NavBackStackEntry-136ea5e5fc1780ea94b7f254b370a11a?pvs=4">NavBackStackEntry와 컴포즈에서의 ViewModel 공유</a> </li>
   <li><a href="https://cultured-lan-6c6.notion.site/CompositionLocal-141ea5e5fc1780359874cac0efa77d2d?pvs=4">CompositionLocal</a></li>
-  <li><a href="https://cultured-lan-6c6.notion.site/hiltViewModel-vs-viewModel-137ea5e5fc17801a9ceed78aa9ff1de6?pvs=4">viewModel() vs hiltViewModel()</a>
+  <li><a href="https://cultured-lan-6c6.notion.site/hiltViewModel-vs-viewModel-137ea5e5fc17801a9ceed78aa9ff1de6?pvs=4">viewModel()과 hiltViewModel()</a>
   </li>
   <li>
     마커 클러스터링
