@@ -45,6 +45,7 @@
   <li><a href="https://cultured-lan-6c6.notion.site/ViewModel-NavBackStackEntry-136ea5e5fc1780ea94b7f254b370a11a?pvs=4">NavBackStackEntry와 컴포즈에서의 ViewModel 공유</a> </li>
   <li><a href="https://cultured-lan-6c6.notion.site/CompositionLocal-141ea5e5fc1780359874cac0efa77d2d?pvs=4">CompositionLocal</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/hiltViewModel-vs-viewModel-137ea5e5fc17801a9ceed78aa9ff1de6?pvs=4">viewModel()과 hiltViewModel()</a>
+  <li><a href="https://cultured-lan-6c6.notion.site/NaverMap-Composable-141ea5e5fc178062af40c1452017b50e?pvs=4">NaverMap을 Composable함수에서 사용하기</a>
   </li>
   <li>
     마커 클러스터링
