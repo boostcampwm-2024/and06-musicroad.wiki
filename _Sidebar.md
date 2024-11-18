@@ -91,6 +91,12 @@
   </ul>
 </details>
 <details>
+<summary><h2>💬 4주차 </h2></summary>
+  <ul>
+    <li><a href="https://cultured-lan-6c6.notion.site/Week4-142ea5e5fc17800b98fee84d2fa80ada?pvs=4">데일리 스크럼</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-18-142ea5e5fc1780479059c1cf5f191817?pvs=4">24-11-18</a></li>
+  </ul>
+</details>
 <summary><h2>👀 팀 회고</h2></summary>
 <ul>
   <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
