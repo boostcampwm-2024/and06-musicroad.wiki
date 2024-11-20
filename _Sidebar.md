@@ -54,11 +54,12 @@
     </ul>
   </li>
    <li>음원 재생
-    <ul><a href="https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4">음원 재생 - 기술 검토 및 기획 </a></ul>
+    <ul><a href="https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4">음원 재생 - 기술 검토 및 기획</a></ul>
    </li>
   <li>
     영상 처리
-    <ul><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획 </a></ul>
+    <ul><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획</a></ul>
+    <ul><a href="https://cultured-lan-6c6.notion.site/144ea5e5fc1780129124e216472f59cb?pvs=4">뮤직비디오 정보 가져오기</a></ul>
   </li>
 </ul>
 <details>
