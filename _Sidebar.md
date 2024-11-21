@@ -89,6 +89,7 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-11-13bea5e5fc1780b3b009dc3241b3c2f2?pvs=4">24-11-11</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-12-13cea5e5fc17803383dec7d1cd5ff81d?pvs=4">24-11-12</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-13-13dea5e5fc17800cb7bde3ca9be5c77c?pvs=4">24-11-13</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-14-13eea5e5fc1780aea38acf5b4eabbc09?pvs=4">24-11-14</a></li>
   </ul>
 </details>
 <details>
@@ -97,6 +98,8 @@
     <li><a href="https://cultured-lan-6c6.notion.site/Week4-142ea5e5fc17800b98fee84d2fa80ada?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-18-142ea5e5fc1780479059c1cf5f191817?pvs=4">24-11-18</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-19-143ea5e5fc1780369471ebe806d0a4d4?pvs=4">24-11-19</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-20-144ea5e5fc17802996bbf3dcfbf74ac4?pvs=4">24-11-20</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-21-145ea5e5fc1780f98ea9cdf8180c050b?pvs=4">24-11-21</a></li>
   </ul>
 </details>
 <summary><h2>👀 팀 회고</h2></summary>
