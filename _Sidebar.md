@@ -105,6 +105,13 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-21-145ea5e5fc1780f98ea9cdf8180c050b?pvs=4">24-11-21</a></li>
   </ul>
 </details>
+<details>
+<summary><h2>💬 5주차 </h2></summary>
+  <ul>
+    <li><a href="https://cultured-lan-6c6.notion.site/Week5-149ea5e5fc178047943bf910473fa250?pvs=4">데일리 스크럼</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-25-149ea5e5fc1780028164de7317fa08ca?pvs=4">24-11-25</a></li>
+  </ul>
+</details>
 <summary><h2>👀 팀 회고</h2></summary>
 <ul>
   <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
