@@ -1,25 +1,13 @@
 <h1>🎧 Music Road</h1>
-<h2> 프로젝트 소개 </h2>
+<h2> 📑프로젝트 소개 </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/MusicRoad-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
   </ul>
-<h2>✏️ 프로젝트 규칙</h2>
+<h2>✏️ 팀 규칙</h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a></li>
   </ul>
-<h2>💼 발표 자료</h2>
-<ul>
-  <li>
-    <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.p">1주차 발표 자료</a>
-  </li>
-  <li>
-    <a href="https://cultured-lan-6c6.notion.site/2-137ea5e5fc1780ecab60f8b4c64f4aae?pvs=4">2주차 발표 자료</a>
-  </li>
-  <li>
-    <a href="https://cultured-lan-6c6.notion.site/3-13eea5e5fc17808e92b8fb1cc2566332?pvs=4">3주차 발표 자료</a>
-  </li>
-</ul>
 <h2> 🛠 기술 및 학습</h2>
 <ul>
   <li>
@@ -66,8 +54,9 @@
     <ul><a href="https://cultured-lan-6c6.notion.site/Swipe-142ea5e5fc1780bdb490ea09c310e5fc?pvs=4">Swipe 제스처로 자연스럽게 영상 재생하기</a></ul>
   </li>
 </ul>
+<h2> 주차별 기록 </h2>
 <details>
-<summary><h2>💬 1주차 </h2></summary>
+<summary>💬 1주차 </summary>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week1-%E2%80%90-10%EC%9B%94-29%EC%9D%BC">24-10-29</a></li>
@@ -77,7 +66,7 @@
   </ul>
 </details>
 <details>
-<summary><h2>💬 2주차 </h2></summary>
+<summary>💬 2주차</summary>
   <ul>
     <li><a href="http://cultured-lan-6c6.notion.site">데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Week2-%E2%80%90-11%EC%9B%94-04%EC%9D%BC">24-11-04</a></li>
@@ -87,7 +76,7 @@
   </ul>
 </details>
 <details>
-<summary><h2>💬 3주차 </h2></summary>
+<summary>💬 3주차 </summary>
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week3-130ea5e5fc17802f8dccc7a4ff7baa99?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-11-13bea5e5fc1780b3b009dc3241b3c2f2?pvs=4">24-11-11</a></li>
@@ -97,7 +86,7 @@
   </ul>
 </details>
 <details>
-<summary><h2>💬 4주차 </h2></summary>
+<summary>💬 4주차 </summary>
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week4-142ea5e5fc17800b98fee84d2fa80ada?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-18-142ea5e5fc1780479059c1cf5f191817?pvs=4">24-11-18</a></li>
@@ -107,15 +96,28 @@
   </ul>
 </details>
 <details>
-<summary><h2>💬 5주차 </h2></summary>
+<summary>💬 5주차 </summary>
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week5-149ea5e5fc178047943bf910473fa250?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-25-149ea5e5fc1780028164de7317fa08ca?pvs=4">24-11-25</a></li>
   </ul>
 </details>
+<h2>💼 발표 자료</h2>
+<ul>
+  <li>
+    <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.p">1주차 발표 자료</a>
+  </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/2-137ea5e5fc1780ecab60f8b4c64f4aae?pvs=4">2주차 발표 자료</a>
+  </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/3-13eea5e5fc17808e92b8fb1cc2566332?pvs=4">3주차 발표 자료</a>
+  </li>
+</ul>
 <summary><h2>👀 팀 회고</h2></summary>
 <ul>
   <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/3-138ea5e5fc1780c883ddeafa599152bc?pvs=4">3주차 팀 회고</a></li>
 </ul>
 </details>
+
