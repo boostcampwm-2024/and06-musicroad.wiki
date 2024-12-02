@@ -98,6 +98,7 @@
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/Week5-149ea5e5fc178047943bf910473fa250?pvs=4">데일리 스크럼</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/11-25-149ea5e5fc1780028164de7317fa08ca?pvs=4">24-11-25</a></li>
+    <li><a href="https://cultured-lan-6c6.notion.site/11-29-14dea5e5fc178004b15fe28d20866ae6?pvs=4">24-11-29</a></li>
   </ul>
 </details>
 <h2>💼 발표 자료</h2>
