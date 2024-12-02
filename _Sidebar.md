@@ -111,6 +111,12 @@
   <li>
     <a href="https://cultured-lan-6c6.notion.site/3-13eea5e5fc17808e92b8fb1cc2566332?pvs=4">3주차 발표 자료</a>
   </li>
+  <li>
+    <a href="https://cultured-lan-6c6.notion.site/4-146ea5e5fc178069beecc3e56755e59f?pvs=4">4주차 발표 자료</a>
+  </li>
+  <li>
+    <a href="https://www.canva.com/design/DAGXyDblTlE/x3gOQXJ6DjmcQ_WlT2c9qg/view?utm_content=DAGXyDblTlE&utm_campaign=designshare&utm_medium=link&utm_source=editor">5주차 발표 자료</a>
+  </li>
 </ul>
 <summary><h2>👀 팀 회고</h2></summary>
 <ul>
