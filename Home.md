@@ -22,8 +22,6 @@
 |<img src="https://avatars.githubusercontent.com/u/88606886?v=4" width="150">|<img src="https://avatars.githubusercontent.com/u/31722615?v=4" width="150">|<img src="https://avatars.githubusercontent.com/u/30407907?v=4" width="150">|
 |[@meanjoo](https://github.com/meanjoo)|[@miler198](https://github.com/miller198)|[@yuni-ju](https://github.com/yuni-ju)|
 
-## 서비스 구조도
-
 ## 주요 진행과정
 
 ### 지도
