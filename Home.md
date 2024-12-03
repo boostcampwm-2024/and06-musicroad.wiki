@@ -54,6 +54,10 @@
 
 ### 음원재생
 
+[음원 재생 - 기술 검토 및 기획](https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4)
+
+[ExoPlayer로 음원재생하기](https://cultured-lan-6c6.notion.site/ExoPlayer-145ea5e5fc1780849b36c0db2305b47e?pvs=4)
+
 ### 뮤직비디오
 
 ## 기술 및 학습
