@@ -52,10 +52,10 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 
 ### 지도
 
-- [마커 아이콘 커스텀 뷰 만들기](https://www.notion.so/13aea5e5fc1780e3a497fb5cdc4e2e9c?pvs=21)
-- [네이버맵SDK 마커 클러스터링](https://www.notion.so/14fea5e5fc17800dab55f4ccf3137748?pvs=21)
 - [NaverMap을 Composable함수에서 사용하기](https://www.notion.so/141ea5e5fc178062af40c1452017b50e?pvs=21)
 - [지도에 위치 표시 및 초기 로딩 속도 개선](https://www.notion.so/135ea5e5fc17800da096c51e15b8b752?pvs=21)
+- [마커 아이콘 커스텀 뷰 만들기](https://www.notion.so/13aea5e5fc1780e3a497fb5cdc4e2e9c?pvs=21)
+- [네이버맵SDK 마커 클러스터링](https://www.notion.so/14fea5e5fc17800dab55f4ccf3137748?pvs=21)
 
 ### 음원 재생
 
@@ -78,6 +78,7 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 - [반응형으로 만드는 InfoWindow UI](https://www.notion.so/13aea5e5fc1780c8a4c1ee28618b73f1?pvs=21)
 - Paging을 사용해 검색 결과 무한 스크롤
 - Firestore에서 정보 관리하기
+- CloudFunction 사용하기
 
 
 ## 👨‍👩‍👧‍👦 팀원 소개
