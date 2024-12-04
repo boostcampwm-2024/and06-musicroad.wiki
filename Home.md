@@ -75,7 +75,7 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 
 - 빌드 타입에 따라 프로젝트 설정하기
 - Paging을 사용해 검색 결과 무한 스크롤
-- Firestore에서 정보 관리하기
+- [Firestore로 데이터 관리하기](https://vaulted-system-3ae.notion.site/Firestore-152f85098cd58040b963e9a2086f43ee)
 - CloudFunction 사용하기
 
 
