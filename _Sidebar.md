@@ -27,7 +27,7 @@
     <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/144ea5e5fc1780129124e216472f59cb?pvs=4">뮤직비디오 정보 가져오기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/Swipe-142ea5e5fc1780bdb490ea09c310e5fc?pvs=4">Swipe 제스처로 자연스럽게 영상 재생하기</a></li>
-    <li><뮤직비디오 오버레이와 컨트롤러 구현</li>
+    <li>뮤직비디오 오버레이와 컨트롤러 구현</li>
     <li>화면 회전 시 플레이어 상태 유지하기</li>
     <li>사용자의 눈에 잘 띄도록! 뮤직비디오 UX 개선</li>
   </ul>
