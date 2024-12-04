@@ -54,7 +54,7 @@
 </ul>
 
 <h2> 주차별 기록 </h2>
-<ul>
+
 <details>
 <summary>💬 1주차 </summary>
   <ul>
@@ -110,7 +110,7 @@
 https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pvs=4">24-12-02 QA</a></li>
   </ul>
 </details>
-</ul>
+
 <h2>💼 발표 자료</h2>
 <ul>
   <li>
