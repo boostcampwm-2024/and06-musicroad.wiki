@@ -1,4 +1,3 @@
-<h1>🎧 Music Road</h1>
 <h2> 📑프로젝트 소개 </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/MusicRoad-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
@@ -111,7 +110,8 @@ https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pv
   </ul>
 </details>
 
-<h2>💼 발표 자료</h2>
+<details>
+<summary><h2>💼 발표 자료</h2></summary>
 <ul>
   <li>
     <a href="https://docs.google.com/presentation/d/1yCP3EK_TkzUEZcXYdLJLGuaQziQNNQmusOALOlTFTfE/edit#slide=id.p">1주차 발표 자료</a>
