@@ -1,5 +1,5 @@
 <div align="center">
-   <h1>Music Road</h1>
+   <h1> 🎧 Music Road</h1>
    위치 기반 노래 공유 및 플레이어 서비스
 </div>
 
