@@ -27,11 +27,16 @@
     <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/144ea5e5fc1780129124e216472f59cb?pvs=4">뮤직비디오 정보 가져오기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/Swipe-142ea5e5fc1780bdb490ea09c310e5fc?pvs=4">Swipe 제스처로 자연스럽게 영상 재생하기</a></li>
+    <li><뮤직비디오 오버레이와 컨트롤러 구현</li>
+    <li>화면 회전 시 플레이어 상태 유지하기</li>
+    <li>사용자의 눈에 잘 띄도록! 뮤직비디오 UX 개선</li>
   </ul>
 <h3>공통</h3>
   <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a></li>
+    <li>Paging을 사용해 검색 결과 무한 스크롤</li>
+    <li>빌드 타입에 따라 프로젝트 설정하기</li>
   </ul>
 <h2> 📚 기술 및 학습</h2>
 <ul>
