@@ -102,6 +102,13 @@
     <li><a href="https://cultured-lan-6c6.notion.site/11-29-14dea5e5fc178004b15fe28d20866ae6?pvs=4">24-11-29</a></li>
   </ul>
 </details>
+<details>
+<summary>💬 6주차 </summary>
+  <ul>
+    <li><a href="
+https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pvs=4">24-12-02 QA</a></li>
+  </ul>
+</details>
 <h2>💼 발표 자료</h2>
 <ul>
   <li>
