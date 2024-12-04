@@ -26,7 +26,7 @@
   <h3>공통</h3>
     <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a></li>
-<h2> 🛠 기술 및 학습</h2>
+<h2> 📚 기술 및 학습</h2>
 <ul>
   <li>
     <a href="https://cultured-lan-6c6.notion.site/Firebase-Firestore-vs-RealtimeDB-134ea5e5fc1780cb858dd2def297f16f?pvs=4">Firestore vs RealtimeDB 비교</a>
@@ -119,11 +119,6 @@ https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pv
   <li>
     <a href="https://www.canva.com/design/DAGXyDblTlE/x3gOQXJ6DjmcQ_WlT2c9qg/view?utm_content=DAGXyDblTlE&utm_campaign=designshare&utm_medium=link&utm_source=editor">5주차 발표 자료</a>
   </li>
-</ul>
-<summary><h2>👀 팀 회고</h2></summary>
-<ul>
-  <li><a href="https://www.notion.so/2-138ea5e5fc178046ba94dd074a50a734">2주차 팀 회고</a></li>
-  <li><a href="https://cultured-lan-6c6.notion.site/3-138ea5e5fc1780c883ddeafa599152bc?pvs=4">3주차 팀 회고</a></li>
 </ul>
 </details>
 
