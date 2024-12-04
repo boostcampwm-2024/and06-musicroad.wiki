@@ -59,7 +59,6 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 
 ### 음원 재생
 
-- [음원 재생 - 기술 검토 및 기획](https://www.notion.so/139ea5e5fc17805d86ccd288f434be9a?pvs=21)
 - [ExoPlayer로 음원재생하기](https://www.notion.so/145ea5e5fc1780849b36c0db2305b47e?pvs=21)
 - [Visualizer + Compose 오디오 시각화](https://www.notion.so/14bea5e5fc178002a1a0f6c794617c37?pvs=21)
 - [백그라운드 플레이어(1) - MediaSession](https://scratch-energy-939.notion.site/1-MediaSession-1516f05e19ba812f9596c97fa15707c2?pvs=4)
