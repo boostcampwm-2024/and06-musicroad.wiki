@@ -10,6 +10,7 @@
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a></li>
   </ul>
 <h2> 💡 진행 과정</h2>
+<ul>
   <h3>지도</h3>
     <li><a href="https://cultured-lan-6c6.notion.site/NaverMap-Composable-141ea5e5fc178062af40c1452017b50e?pvs=4">NaverMap을 Composable함수에서 사용하기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/135ea5e5fc17800da096c51e15b8b752?pvs=4">지도에 위치 표시 및 초기 로딩 속도 개선</a></li>
@@ -26,6 +27,7 @@
   <h3>공통</h3>
     <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a></li>
+</ul>
 <h2> 📚 기술 및 학습</h2>
 <ul>
   <li>
