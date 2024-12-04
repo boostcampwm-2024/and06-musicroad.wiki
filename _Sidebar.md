@@ -10,24 +10,30 @@
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">깃 컨벤션</a></li>
   </ul>
 <h2> 💡 진행 과정</h2>
-<ul>
-  <h3>지도</h3>
+<h3>지도</h3>
+  <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/NaverMap-Composable-141ea5e5fc178062af40c1452017b50e?pvs=4">NaverMap을 Composable함수에서 사용하기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/135ea5e5fc17800da096c51e15b8b752?pvs=4">지도에 위치 표시 및 초기 로딩 속도 개선</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/API-13aea5e5fc1780e3a497fb5cdc4e2e9c?pvs=4">마커 아이콘 커스텀 뷰 만들기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/SDK-14fea5e5fc17800dab55f4ccf3137748?pvs=4">네이버맵SDK 마커 클러스터링</a></li>
-  <h3>음원 재생</h3>
+  </ul>
+<h3>음원 재생</h3>
+  <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4">음원 재생 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/ExoPlayer-145ea5e5fc1780849b36c0db2305b47e?pvs=4">ExoPlayer로 음원재생하기</a></li>
 <li><a href="https://cultured-lan-6c6.notion.site/Visualizer-Compose-14bea5e5fc178002a1a0f6c794617c37?pvs=4">Visualizer + Compose 오디오 시각화 </a> </li>
-  <h3>영상 처리</h3>
+  </ul>
+<h3>영상 처리</h3>
+  <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">영상 처리 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/144ea5e5fc1780129124e216472f59cb?pvs=4">뮤직비디오 정보 가져오기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/Swipe-142ea5e5fc1780bdb490ea09c310e5fc?pvs=4">Swipe 제스처로 자연스럽게 영상 재생하기</a></li>
-  <h3>공통</h3>
+  </ul>
+<h3>공통</h3>
+  <ul>
     <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a></li>
-</ul>
+  </ul>
 <h2> 📚 기술 및 학습</h2>
 <ul>
   <li>
@@ -45,10 +51,10 @@
  
   <li><a href="https://cultured-lan-6c6.notion.site/FocusRequester-13eea5e5fc178081bd25d8ed34173eb7?pvs=4">FocusRequester</a></li>
   <li><a href="https://cultured-lan-6c6.notion.site/debounce-sample-146ea5e5fc1780278de6da1fb12c284a?pvs=4">debounce와 sample</a></li>
- 
-  
 </ul>
+
 <h2> 주차별 기록 </h2>
+<ul>
 <details>
 <summary>💬 1주차 </summary>
   <ul>
@@ -104,6 +110,7 @@
 https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pvs=4">24-12-02 QA</a></li>
   </ul>
 </details>
+</ul>
 <h2>💼 발표 자료</h2>
 <ul>
   <li>
