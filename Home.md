@@ -74,8 +74,6 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 ### 공통
 
 - 빌드 타입에 따라 프로젝트 설정하기
-- [동적으로 색상이 변경되는 그라데이션 배경화면](https://www.notion.so/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=21)
-- [반응형으로 만드는 InfoWindow UI](https://www.notion.so/13aea5e5fc1780c8a4c1ee28618b73f1?pvs=21)
 - Paging을 사용해 검색 결과 무한 스크롤
 - Firestore에서 정보 관리하기
 - CloudFunction 사용하기
