@@ -1,4 +1,4 @@
-<h2> 📑프로젝트 소개 </h2>
+<h2>📑 프로젝트 소개 </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/and06-musicroad/wiki/MusicRoad-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서</a></li>
     <li><a href="https://www.figma.com/design/Z2VaHT9bWZ1mSKKLZftfWu/MusicRoad?node-id=41-3833">디자인</a></li>
