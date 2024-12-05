@@ -21,6 +21,10 @@
     <li><a href="https://cultured-lan-6c6.notion.site/139ea5e5fc17805d86ccd288f434be9a?pvs=4">음원 재생 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/ExoPlayer-145ea5e5fc1780849b36c0db2305b47e?pvs=4">ExoPlayer로 음원재생하기</a></li>
 <li><a href="https://cultured-lan-6c6.notion.site/Visualizer-Compose-14bea5e5fc178002a1a0f6c794617c37?pvs=4">Visualizer + Compose 오디오 시각화 </a> </li>
+    <li><a href="https://scratch-energy-939.notion.site/1-MediaSession-1516f05e19ba812f9596c97fa15707c2?pvs=4">백그라운드 플레이어(1) - MediaSession</a> </li>
+    <li><a href="https://scratch-energy-939.notion.site/2-Notification-1526f05e19ba8005985ee535b0249732?pvs=4">백그라운드 플레이어(2) - Notification</a> </li>
+    <li><a href="https://scratch-energy-939.notion.site/3-MediaService-1526f05e19ba80359b13e6faaf62caa7?pvs=4">백그라운드 플레이어(3) - MediaService모듈</a> </li>
+    <li><a href="https://scratch-energy-939.notion.site/4-1536f05e19ba80469f49c17db5908493?pvs=4">백그라운드 플레이어(4) - 구현 </a> </li>
   </ul>
 <h3>영상 재생</h3>
   <ul>
