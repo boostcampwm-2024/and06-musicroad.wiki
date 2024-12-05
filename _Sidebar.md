@@ -22,9 +22,9 @@
     <li><a href="https://cultured-lan-6c6.notion.site/ExoPlayer-145ea5e5fc1780849b36c0db2305b47e?pvs=4">ExoPlayer로 음원재생하기</a></li>
 <li><a href="https://cultured-lan-6c6.notion.site/Visualizer-Compose-14bea5e5fc178002a1a0f6c794617c37?pvs=4">Visualizer + Compose 오디오 시각화 </a> </li>
   </ul>
-<h3>영상 처리</h3>
+<h3>영상 재생</h3>
   <ul>
-    <li><a href="https://cultured-lan-6c6.notion.site/138ea5e5fc1780b2817ad722558936b4?pvs=4">1. 영상 처리 - 기술 검토 및 기획</a></li>
+    <li><a href="https://scratch-energy-939.notion.site/1-1516f05e19ba8168b181f10b6ebf64e6?pvs=4">1. 영상 재생 - 기술 검토 및 기획</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/144ea5e5fc1780129124e216472f59cb?pvs=4">2. 뮤직비디오 정보 가져오기</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/Swipe-142ea5e5fc1780bdb490ea09c310e5fc?pvs=4">3. Swipe 제스처로 자연스럽게 영상 재생하기</a></li>
     <li><a href="https://scratch-energy-939.notion.site/4-2305cac537d34e41b55878ca947c555f?pvs=4">4. 뮤직비디오 오버레이와 컨트롤러 구현</li>
