@@ -41,6 +41,7 @@
     <li><a href="https://cultured-lan-6c6.notion.site/13dea5e5fc17808cb2d3fc2ad54aeb03?pvs=4">동적으로 색상이 변경되는 그라데이션 배경화면</a></li>
     <li><a href="https://cultured-lan-6c6.notion.site/InfoWindow-UI-13aea5e5fc1780c8a4c1ee28618b73f1?pvs=4">반응형으로 만드는 InfoWindow UI</a></li>
     <li><a href="https://scratch-energy-939.notion.site/Paging-b0480bca6f07418cadbd6e35954cf626?pvs=4">Paging을 사용해 검색 결과 무한 스크롤</li>
+    <li><a href="">CloudFunction 사용하기</li>
   </ul>
 <h2> 📚 기술 및 학습</h2>
 <ul>
