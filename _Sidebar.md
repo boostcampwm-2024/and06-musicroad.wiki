@@ -143,6 +143,9 @@ https://cultured-lan-6c6.notion.site/12-2-QA-150ea5e5fc1780d59a1bcf963d98f34d?pv
   <li>
     <a href="https://www.canva.com/design/DAGXyDblTlE/x3gOQXJ6DjmcQ_WlT2c9qg/view?utm_content=DAGXyDblTlE&utm_campaign=designshare&utm_medium=link&utm_source=editor">5주차 발표 자료</a>
   </li>
+  <li>
+    <a href="https://www.figma.com/proto/k5Perhy0nk442U5UJUJj3q/%EB%84%A4%EB%B6%80%EC%BA%A0?node-id=1-32&node-type=canvas&t=755JfsSHCChI2Gya-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A32&share=1">최종 발표 자료</a>
+  </li>
 </ul>
 </details>
 
