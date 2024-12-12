@@ -71,7 +71,7 @@ Music Road는 주변 사람들이 어떤 노래를 듣고 있는지, 더 나아�
 - [Swipe 제스처로 자연스럽게 영상 재생하기](https://www.notion.so/142ea5e5fc1780bdb490ea09c310e5fc?pvs=21)
 - [뮤직비디오 오버레이와 컨트롤러구현](https://scratch-energy-939.notion.site/4-2305cac537d34e41b55878ca947c555f?pvs=4)
 - [Configuration Change 발생 시 플레이어 상태 유지하기](https://scratch-energy-939.notion.site/5-a80c026784314a95abb48ef2cec9c70a?pvs=4)
-- 사용자의 눈에 잘 띄도록 뮤직비디오 UX 개선
+- [사용자의 눈에 잘 띄도록 뮤직비디오 UX 개선](https://scratch-energy-939.notion.site/6-UX-b389c1f3f0d24f3ab1d61ca8964fa487?pvs=4)
 
 ### 공통
 
